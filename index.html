@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LevelUp — Gaming · Sports · Food</title>
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- header / nav -->
+  <header id="site-header">
+    <div class="brand">
+      <div class="logo">L↑</div>
+      <div>
+        <div class="site-title">LevelUp</div>
+        <div class="subtitle">Gaming · Sports · Food</div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gaming">Gaming</a></li>
+        <li><a href="#sports">Sports</a></li>
+        <li><a href="#food">Food</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="cta" href="#subscribe">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-card">
+      <h1>LevelUp — Power your play, fuel your grind</h1>
+      <p>One shop for pro gaming gear, sport essentials and tasty energy snacks.</p>
+
+      <div class="cats">
+        <div class="chip">🎮 Gaming</div>
+        <div class="chip">🏋️ Sports</div>
+        <div class="chip">🍫 Food & Snacks</div>
+      </div>
+
+      <div class="quick-links">
+        <a class="btn" href="#gaming">Shop Gaming</a>
+        <a class="btn" href="#sports">Shop Sports</a>
+        <a class="btn" href="#food">Shop Food</a>
+      </div>
+
+      <div class="address-info">
+        <strong>Address:</strong> 123 Game Ave · <strong>Phone:</strong> +98 912 000 0000
+      </div>
+    </div>
+
+    <div class="promo">
+      <video controls poster="https://picsum.photos/800/450?random=11">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Promo" height="200" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- MAIN LAYOUT -->
+  <main>
+    <div>
+      <!-- ABOUT -->
+      <section id="about">
+        <h2>About LevelUp</h2>
+        <p>LevelUp brings top-tier gaming peripherals, reliable sports gear and tasty energy snacks together — curated for players and doers.</p>
+      </section>
+
+      <!-- GAMING -->
+      <section id="gaming">
+        <h2>🎮 Gaming</h2>
+        <div class="products">
+          <article class="card">
+            <img src="https://picsum.photos/seed/ps5/600/400" alt="PS5 Controller">
+            <h3>Pro Wireless Controller</h3>
+            <div class="price">2,500,000 T</div>
+          </article>
+          <article class="card">
+            <img src="https://picsum.photos/seed/monitor/600/400" alt="Gaming Monitor">
+            <h3>240Hz Gaming Monitor</h3>
+            <div class="price">15,000,000 T</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SPORTS -->
+      <section id="sports">
+        <h2>🏋️ Sports</h2>
+        <div class="products">
+          <article class="card">
+            <img src="https://picsum.photos/seed/boxing/600/400" alt="Boxing Gloves">
+            <h3>Pro Boxing Gloves</h3>
+            <div class="price">850,000 T</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FOOD -->
+      <section id="food">
+        <h2>🍫 Food & Snacks</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Type</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Energy Bar — Nitro</td><td>Protein Bar</td><td>120,000 T</td></tr>
+            <tr><td>Crunch Chips — Salted</td><td>Snack</td><td>50,000 T</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <!-- RIGHT: SIDEBAR -->
+    <aside>
+      <section id="contact">
+        <h4>Order / Contact</h4>
+        <form action="/submit-order"
+        method="post" enctype="multipart/form-data">
+          <label for="fullname">Full name</label>
+          <input id="fullname" name="fullname" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <button type="submit" class="btn">Send Order</button>
+        </form>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <div>
+      <strong>LevelUp</strong> — © <span id="year"></span>
+      <div>Address: 123 Game Ave · Phone: +98 912 000 0000</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
